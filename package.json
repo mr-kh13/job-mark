@@ -2,7 +2,7 @@
   "name": "job-mark",
   "description": "Job application tracker browser extension.",
   "private": true,
-  "version": "0.2.1",
+  "version": "0.2.2",
   "type": "module",
   "packageManager": "pnpm@12.26.0",
   "engines": {
